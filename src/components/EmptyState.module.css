@@ -1,0 +1,23 @@
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  color: var(--color-text-muted);
+}
+
+.message {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}

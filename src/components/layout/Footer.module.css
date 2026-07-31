@@ -1,0 +1,43 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.brand {
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.links {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.links a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: var(--color-primary);
+}
+
+.meta {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: var(--space-4);
+    justify-content: center;
+    text-align: center;
+  }
+}
